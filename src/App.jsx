@@ -64,7 +64,7 @@ const GARDEN = {
 const REPLY = {
   web3formsKey: '', // Not used; FormSubmit is configured below.
   email: 'sarthak20490@gmail.com', // FormSubmit AJAX endpoint + email-app fallback
-  formSubmitToken: ' 58e7ff0769ade027b04e84550fecd60b', // Invisible FormSubmit action token
+  formSubmitToken: '58e7ff0769ade027b04e84550fecd60b', // Invisible FormSubmit action token
   whatsapp: '919646972354', // India country code + number, digits only
   subject: 'A letter from Veronika ♡',
 };
