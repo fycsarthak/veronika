@@ -1,0 +1,7 @@
+/* The main design system is defined in the CSS template inside App.jsx. */
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
